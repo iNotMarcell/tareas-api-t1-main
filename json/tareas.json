@@ -1,0 +1,23 @@
+[
+  {
+    "titulo": "Diseñar base de datos",
+    "descripcion": "Crear diagrama ER y definir tablas principales del sistema",
+    "estado": "EN_PROGRESO",
+    "prioridad": "ALTA",
+    "proyectoId": 1
+  },
+  {
+    "titulo": "Implementar autenticación",
+    "descripcion": "Desarrollar sistema de login con JWT y roles de usuario",
+    "estado": "PENDIENTE",
+    "prioridad": "ALTA",
+    "proyectoId": 1
+  },
+  {
+    "titulo": "Diseñar interfaz de usuario",
+    "descripcion": "Crear mockups y prototipos de pantallas principales",
+    "estado": "COMPLETADA",
+    "prioridad": "MEDIA",
+    "proyectoId": 2
+  }
+  ]

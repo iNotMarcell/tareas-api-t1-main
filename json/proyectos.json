@@ -1,0 +1,16 @@
+[
+  {
+    "nombre": "Sistema de Gestión de Tareas",
+    "descripcion": "Desarrollo de plataforma web para gestión de proyectos y tareas",
+    "fechaInicio": "2025-01-15",
+    "fechaFin": "2025-06-30",
+    "usuarioId": 1
+  },
+  {
+    "nombre": "App Mobile E-commerce",
+    "descripcion": "Aplicación móvil para ventas en línea con catálogo de productos",
+    "fechaInicio": "2025-02-01",
+    "fechaFin": "2025-08-15",
+    "usuarioId": 2
+  }
+]
